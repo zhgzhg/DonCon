@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 512 512">
+    <title>DonCon Logo</title>
+    <desc>A terminal dressed as a don: a tilted fedora, a prompt for a winking face, a moustache, and a suit with a red rose and Arduino's infinity sign for a bow tie</desc>
+
+    <defs>
+        <path id="jacket" d="M48 512 C48 446 104 410 180 378 H332 C408 410 464 446 464 512 Z"/>
+        <clipPath id="insideJacket"><use xlink:href="#jacket"/></clipPath>
+    </defs>
+
+    <g id="suit">
+        <use xlink:href="#jacket" fill="#37474f"/>
+        <path clip-path="url(#insideJacket)" stroke="#546a74" stroke-width="3"
+              d="M72 380 V512 M98 380 V512 M124 380 V512 M150 380 V512 M362 380 V512 M388 380 V512 M414 380 V512 M440 380 V512"/>
+        <path id="shirt" fill="#f6f1e4" d="M186 378 H326 L256 512 Z"/>
+        <g id="lapels" fill="#4b606a">
+            <path d="M186 378 L142 420 L174 440 L156 458 L232 512 H256 Z"/>
+            <path d="M326 378 L370 420 L338 440 L356 458 L280 512 H256 Z"/>
+        </g>
+        <g id="bowTie" stroke-linejoin="round">
+            <path id="infinity" fill="#15191c" stroke="#17a1a5" stroke-width="10"
+                  d="M256 431 C240 411 227 405 214 405 C199 405 190 417 190 431 C190 445 199 457 214 457 C227 457 240 451 256 431
+                     C272 411 285 405 298 405 C313 405 322 417 322 431 C322 445 313 457 298 457 C285 457 272 451 256 431 Z"/>
+            <path id="minusPlus" fill="none" stroke="#f6f1e4" stroke-width="7" d="M203 431 H225 M287 431 H309 M298 420 V442"/>
+        </g>
+        <g id="rose" transform="translate(10 6)">
+            <path fill="#4c9a4a" d="M354 462 Q336 470 334 488 Q354 486 362 470 Z M374 462 Q394 466 400 484 Q380 486 368 472 Z"/>
+            <circle fill="#c62828" cx="364" cy="450" r="19"/>
+            <path fill="none" stroke="#8e1616" stroke-width="4" stroke-linecap="round" d="M364 451 q5 -6 -2 -8 q-11 -1 -9 9 q4 11 16 6 q10 -7 4 -18"/>
+        </g>
+    </g>
+
+    <g id="terminal">
+        <path fill="#17a1a5" d="M106 188 H406 V362 Q406 392 376 392 H136 Q106 392 106 362 Z"/>
+        <path fill="#1e1e1e" d="M122 188 H390 V358 Q390 376 372 376 H140 Q122 376 122 358 Z"/>
+        <path id="prompt" fill="none" stroke="#f6f1e4" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"
+              d="M178 240 L214 264 L178 288 M284 288 H334"/>
+        <path id="moustache" fill="#17a1a5"
+              d="M256 318 C246 306 226 306 212 318 C200 328 186 330 172 322 C178 344 204 350 226 342 C240 337 250 334 256 326
+                 C262 334 272 337 286 342 C308 350 334 344 340 322 C326 330 312 328 300 318 C286 306 266 306 256 318 Z"/>
+    </g>
+
+    <g id="fedora" transform="rotate(-7 256 180)">
+        <path id="crown" fill="#006468" d="M146 172 C146 112 158 62 186 44 C210 29 234 40 256 56 C278 40 302 29 326 44 C354 62 366 112 366 172 Z"/>
+        <path id="pinch" fill="#004d50" d="M256 56 C244 74 226 92 214 122 C232 112 246 104 256 104 C266 104 280 112 298 122 C286 92 268 74 256 56 Z"/>
+        <path id="band" fill="#15191c" d="M147 134 C206 152 306 152 365 134 L366 176 C306 192 206 192 146 176 Z"/>
+        <path id="brim" fill="#00797e" d="M36 166 C62 148 104 162 146 168 C210 184 302 184 366 168 C408 162 450 148 476 166 C482 194 420 218 256 218 C92 218 30 194 36 166 Z"/>
+        <path id="brimEdge" fill="#004d50" d="M36 166 C44 190 130 204 256 204 C382 204 468 190 476 166 C482 194 420 218 256 218 C92 218 30 194 36 166 Z"/>
+    </g>
+</svg>
