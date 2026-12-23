@@ -9,10 +9,11 @@ on:
 jobs:
   build:
     # The tests run real shells in real pseudo terminals, which are different on each system
+    # Arduino IDE 1.x for macOS comes with Intel Java only
     strategy:
       fail-fast: false
       matrix:
-        os: [ ubuntu-latest, windows-latest, macos-latest ]
+        os: [ ubuntu-latest, windows-latest, macos-26-intel ]
     runs-on: ${{ matrix.os }}
 
     steps:
