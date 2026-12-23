@@ -22,12 +22,12 @@
         <connection>scm:git:git@github.com:zhgzhg/doncon.git</connection>
         <developerConnection>scm:git:git@github.com:zhgzhg/doncon.git</developerConnection>
         <url>https://github.com/zhgzhg/doncon</url>
-        <tag>HEAD</tag>
+        <tag>0.1.0</tag>
     </scm>
 
     <groupId>com.github.zhgzhg</groupId>
     <artifactId>doncon</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
 
     <properties>
         <maven.compiler.source>1.8</maven.compiler.source>
